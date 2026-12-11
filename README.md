@@ -16,7 +16,7 @@
   <a href="https://github.com/thgdsrbrANJOS/resonant-mobile-releases/releases/latest"><img alt="Última versão / Latest version" src="https://img.shields.io/github/v/release/thgdsrbrANJOS/resonant-mobile-releases?label=vers%C3%A3o%20%2F%20version&color=0A74DA&style=for-the-badge"></a>
   <img alt="Android 7.0+" src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white">
   <img alt="Criptografado / Encrypted" src="https://img.shields.io/badge/status-criptografado%20%2F%20encrypted-2AA8F5?style=for-the-badge&logo=letsencrypt&logoColor=white">
-  <img alt="Sem anúncios / No ads" src="https://img.shields.io/badge/sem%20an%C3%BAncios%20%2F%20no%20ads-%E2%9C%93-2AA8F5?style=for-the-badge">
+  <img alt="PT | EN" src="https://img.shields.io/badge/idioma%20%2F%20language-PT%20%7C%20EN-2AA8F5?style=for-the-badge">
 </p>
 
 <p align="center">
@@ -51,7 +51,8 @@ O app **RESONANT** mostra no celular, em tempo real, se o espectrômetro de RMN 
 - 👤 **Quem está em turno** e a última análise feita.
 - 🔐 **Criptografado de ponta a ponta:** só abre com a senha do operador e o segredo do celular pareado.
 - 📱 **Um celular por operador,** pareado por QR code; o administrador pode desconectar qualquer um.
-- 🔄 **Atualizações automáticas:** o app avisa quando sai uma versão nova e instala com um toque (Sobre → Procurar atualizações).
+- 🔄 **Atualizações automáticas:** ao abrir, o app procura uma versão nova e instala com um toque (ou em Sobre → Procurar atualizações).
+- 🌐 **Português e inglês,** com **tema claro ou escuro** — segue o celular ou escolha em Sobre.
 - 🚫 **Sem servidor, sem anúncios e sem rastreamento.**
 
 ### Instalar
@@ -80,7 +81,8 @@ The **RESONANT** app shows on your phone, in real time, whether the lab's NMR sp
 - 👤 **Who is on shift** and the last analysis.
 - 🔐 **End-to-end encrypted:** only opens with the operator's password and the paired phone's secret.
 - 📱 **One phone per operator,** paired by QR code; the administrator can disconnect any phone.
-- 🔄 **Automatic updates:** the app tells you when a new version is out and installs it with one tap (About → Check for updates).
+- 🔄 **Automatic updates:** when opened, the app looks for a new version and installs it with one tap (or About → Check for updates).
+- 🌐 **English and Portuguese,** with a **light or dark theme** — follows the phone or choose it in About.
 - 🚫 **No server, no ads and no tracking.**
 
 Requires **RESONANT 2.06** or newer on the spectrometer computer.
