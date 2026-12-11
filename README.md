@@ -52,6 +52,7 @@ O app **RESONANT** mostra no celular, em tempo real, se o espectrômetro de RMN 
 - 🔐 **Criptografado de ponta a ponta:** só abre com a senha do operador e o segredo do celular pareado.
 - 📱 **Um celular por operador,** pareado por QR code; o administrador pode desconectar qualquer um.
 - 🔄 **Atualizações automáticas:** ao abrir, o app procura uma versão nova e instala com um toque (ou em Sobre → Procurar atualizações).
+- 🕘 **Minhas análises:** deslize para a direita e veja as suas análises — tipo, NS, início, fim e tempo de máquina (só as suas).
 - 🌐 **Português e inglês,** com **tema claro ou escuro** — segue o celular ou escolha em Sobre.
 - 🚫 **Sem servidor, sem anúncios e sem rastreamento.**
 
@@ -82,6 +83,7 @@ The **RESONANT** app shows on your phone, in real time, whether the lab's NMR sp
 - 🔐 **End-to-end encrypted:** only opens with the operator's password and the paired phone's secret.
 - 📱 **One phone per operator,** paired by QR code; the administrator can disconnect any phone.
 - 🔄 **Automatic updates:** when opened, the app looks for a new version and installs it with one tap (or About → Check for updates).
+- 🕘 **My analyses:** swipe right to see your analyses — type, NS, start, end and machine time (only yours).
 - 🌐 **English and Portuguese,** with a **light or dark theme** — follows the phone or choose it in About.
 - 🚫 **No server, no ads and no tracking.**
 
