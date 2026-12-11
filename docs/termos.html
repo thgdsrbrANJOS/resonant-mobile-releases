@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RESONANT · Termos de uso</title>
+<meta name="description" content="Termos de uso do app RESONANT para Android.">
+<link rel="icon" href="images/logo-light.png">
+<script>
+  (function () {
+    var r = document.documentElement, l = null, th = null;
+    try { l = localStorage.getItem('resonant-lang'); th = localStorage.getItem('resonant-theme'); } catch (e) { }
+    if (!l && location.hash === '#english') l = 'en';
+    r.lang = (l || ((navigator.language || 'pt').toLowerCase().indexOf('pt') === 0 ? 'pt' : 'en')) === 'en' ? 'en' : 'pt-BR';
+    r.setAttribute('data-theme', th || (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+  })();
+</script>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<span hidden data-title-pt="RESONANT · Termos de uso" data-title-en="RESONANT · Terms of use"></span>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img data-logo src="images/logo-light.png" alt=""><span>RESONANT</span></a>
+    <nav class="nav">
+      <a href="index.html"><span data-lang="pt">Início</span><span data-lang="en">Home</span></a>
+      <a href="index.html#como-funciona"><span data-lang="pt">Como funciona</span><span data-lang="en">How it works</span></a>
+      <a href="index.html#instalar"><span data-lang="pt">Instalar</span><span data-lang="en">Install</span></a>
+      <a href="privacidade.html"><span data-lang="pt">Privacidade</span><span data-lang="en">Privacy</span></a>
+      <a href="suporte.html"><span data-lang="pt">Suporte</span><span data-lang="en">Support</span></a>
+    </nav>
+    <div class="top-actions">
+      <div class="seg" role="group" aria-label="Idioma / Language">
+        <button type="button" data-set-lang="pt" aria-pressed="true">PT</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button type="button" class="icon-btn" data-toggle-theme title="Tema claro / escuro · Light / dark theme" aria-label="Tema claro ou escuro · Light or dark theme">
+        <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <a class="btn primary small" data-download href="https://github.com/thgdsrbrANJOS/resonant-mobile-releases/releases/latest"><span data-lang="pt">Baixar</span><span data-lang="en">Download</span></a>
+    </div>
+  </div>
+</header>
+
+<main class="doc">
+  <h1><span data-lang="pt">Termos de uso</span><span data-lang="en">Terms of use</span></h1>
+  <p class="updated"><span data-lang="pt">App RESONANT 1.02</span><span data-lang="en">RESONANT app 1.02</span></p>
+  <div class="card legal" data-lang="pt">
+<p>Ao instalar ou usar o app RESONANT, você concorda com estes termos. Se não concordar, não instale nem use o app.</p>
+<h2>1. O que é o app</h2>
+<p>O app RESONANT mostra no celular o status do espectrômetro de RMN do laboratório: se a máquina está disponível, quem está operando e qual análise está rodando. Ele funciona junto com o programa RESONANT para Windows, instalado no computador do espectrômetro, e só mostra informações; não altera nada no programa nem no aparelho.</p>
+<h2>2. Quem pode usar</h2>
+<p>O app é para operadores cadastrados no RESONANT do laboratório. O acesso exige o pareamento do celular pelo QR code mostrado no RESONANT e o login com o e-mail e a senha do operador. Cada operador pode ter um celular conectado por vez: conectar outro celular desconecta o anterior.</p>
+<h2>3. Sua conta</h2>
+<p>A senha é a mesma do RESONANT e é pessoal. Não a compartilhe nem mostre o QR code de pareamento a outras pessoas. Se a senha for trocada no RESONANT, o app pede a senha nova. O administrador do RESONANT pode desconectar o celular a qualquer momento.</p>
+<h2>4. Licença</h2>
+<p>O app é software proprietário, licenciado e não vendido, de forma limitada, não exclusiva e intransferível, para uso com uma licença válida do RESONANT. Todos os direitos sobre o app (código, interface, marca e estrutura) pertencem ao desenvolvedor. É proibido copiar, revender, sublicenciar, fazer engenharia reversa, descompilar ou modificar o app, exceto quando a lei aplicável expressamente permitir.</p>
+<h2>5. Componentes de terceiros</h2>
+<p>O app inclui bibliotecas de código aberto sob as licenças MIT, Apache 2.0 e BSD, que continuam sob as próprias licenças. A lista completa e os textos das licenças estão em Sobre &gt; Licenças de terceiros.</p>
+<h2>6. Informações mostradas</h2>
+<p>O status é atualizado pelo computador do RESONANT, em geral em segundos, mas pode atrasar por falta de internet no computador ou no celular. A previsão de término de uma análise é uma estimativa feita pelos parâmetros do experimento. Não use o app como única fonte para decisões críticas: em caso de dúvida, confira no próprio equipamento.</p>
+<h2>7. Isenção de garantias e limitação de responsabilidade</h2>
+<p>O app é fornecido &quot;no estado em que se encontra&quot;, sem garantias de qualquer espécie, na máxima extensão permitida pela lei. O desenvolvedor não se responsabiliza por informações atrasadas ou incorretas causadas por falhas de rede, do computador do laboratório ou de serviços de terceiros (como o Google Drive).</p>
+<h2>8. Disposições gerais</h2>
+<p>Estes termos são regidos pelas leis da República Federativa do Brasil. Dúvidas e suporte: <a href="https://thgdsrbranjos.github.io/resonant-mobile-releases/suporte.html">thgdsrbranjos.github.io/resonant-mobile-releases/suporte.html</a>.</p>
+<p>© 2026 Thiago Anjos. RESONANT — Todos os direitos reservados.</p>
+  </div>
+  <div class="card legal" data-lang="en">
+<p>By installing or using the RESONANT app, you agree to these terms. If you do not agree, do not install or use the app.</p>
+<h2>1. What the app is</h2>
+<p>The RESONANT app shows on the phone the status of the lab's NMR spectrometer: whether the instrument is available, who is operating it and which analysis is running. It works together with the RESONANT program for Windows, installed on the spectrometer computer, and only shows information; it changes nothing in the program or in the instrument.</p>
+<h2>2. Who can use it</h2>
+<p>The app is for operators registered in the lab's RESONANT. Access requires pairing the phone through the QR code shown in RESONANT and signing in with the operator's e-mail and password. Each operator can have one connected phone at a time: connecting another phone disconnects the previous one.</p>
+<h2>3. Your account</h2>
+<p>The password is the same as in RESONANT and is personal. Do not share it or show the pairing QR code to other people. If the password is changed in RESONANT, the app asks for the new one. The RESONANT administrator can disconnect the phone at any time.</p>
+<h2>4. License</h2>
+<p>The app is proprietary software, licensed and not sold, on a limited, non-exclusive and non-transferable basis, for use with a valid RESONANT license. All rights to the app (code, interface, brand and structure) belong to the developer. Copying, reselling, sublicensing, reverse engineering, decompiling or modifying the app is prohibited, except where applicable law expressly allows it.</p>
+<h2>5. Third-party components</h2>
+<p>The app includes open-source libraries under the MIT, Apache 2.0 and BSD licenses, which remain under their own licenses. The full list and license texts are in About &gt; Third-party licenses and on the <a href="licencas.html">licenses page</a>.</p>
+<h2>6. Information shown</h2>
+<p>The status is updated by the RESONANT computer, usually within seconds, but may be delayed by a lack of internet on the computer or on the phone. The expected end of an analysis is an estimate based on the experiment's parameters. Do not use the app as the only source for critical decisions: when in doubt, check the instrument itself.</p>
+<h2>7. Disclaimer of warranties and limitation of liability</h2>
+<p>The app is provided "as is", without warranties of any kind, to the maximum extent permitted by law. The developer is not liable for delayed or incorrect information caused by network failures, by the lab computer or by third-party services (such as Google Drive).</p>
+<h2>8. General provisions</h2>
+<p>These terms are governed by the laws of the Federative Republic of Brazil. Questions and support: <a href="suporte.html">support page</a>.</p>
+<p>© 2026 Thiago Anjos. RESONANT — All rights reserved.</p>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div><span data-lang="pt">Desenvolvido por</span><span data-lang="en">Developed by</span> <b>Thiago Anjos</b> · © 2026 RESONANT</div>
+    <nav>
+      <a href="privacidade.html"><span data-lang="pt">Privacidade</span><span data-lang="en">Privacy</span></a>
+      <a href="termos.html"><span data-lang="pt">Termos de uso</span><span data-lang="en">Terms of use</span></a>
+      <a href="exclusao.html"><span data-lang="pt">Exclusão de dados</span><span data-lang="en">Data deletion</span></a>
+      <a href="licencas.html"><span data-lang="pt">Licenças</span><span data-lang="en">Licenses</span></a>
+      <a href="suporte.html"><span data-lang="pt">Suporte</span><span data-lang="en">Support</span></a>
+      <a href="https://github.com/thgdsrbrANJOS/resonant-mobile-releases">GitHub</a>
+    </nav>
+  </div>
+</footer>
+<div class="lightbox" id="lightbox"><img alt=""></div>
+<script src="assets/site.js"></script>
+</body>
+</html>

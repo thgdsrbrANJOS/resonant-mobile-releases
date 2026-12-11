@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RESONANT · Suporte</title>
+<meta name="description" content="Suporte do app RESONANT para Android.">
+<link rel="icon" href="images/logo-light.png">
+<script>
+  (function () {
+    var r = document.documentElement, l = null, th = null;
+    try { l = localStorage.getItem('resonant-lang'); th = localStorage.getItem('resonant-theme'); } catch (e) { }
+    if (!l && location.hash === '#english') l = 'en';
+    r.lang = (l || ((navigator.language || 'pt').toLowerCase().indexOf('pt') === 0 ? 'pt' : 'en')) === 'en' ? 'en' : 'pt-BR';
+    r.setAttribute('data-theme', th || (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+  })();
+</script>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<span hidden data-title-pt="RESONANT · Suporte" data-title-en="RESONANT · Support"></span>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img data-logo src="images/logo-light.png" alt=""><span>RESONANT</span></a>
+    <nav class="nav">
+      <a href="index.html"><span data-lang="pt">Início</span><span data-lang="en">Home</span></a>
+      <a href="index.html#como-funciona"><span data-lang="pt">Como funciona</span><span data-lang="en">How it works</span></a>
+      <a href="index.html#instalar"><span data-lang="pt">Instalar</span><span data-lang="en">Install</span></a>
+      <a href="privacidade.html"><span data-lang="pt">Privacidade</span><span data-lang="en">Privacy</span></a>
+      <a href="suporte.html"><span data-lang="pt">Suporte</span><span data-lang="en">Support</span></a>
+    </nav>
+    <div class="top-actions">
+      <div class="seg" role="group" aria-label="Idioma / Language">
+        <button type="button" data-set-lang="pt" aria-pressed="true">PT</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button type="button" class="icon-btn" data-toggle-theme title="Tema claro / escuro · Light / dark theme" aria-label="Tema claro ou escuro · Light or dark theme">
+        <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <a class="btn primary small" data-download href="https://github.com/thgdsrbrANJOS/resonant-mobile-releases/releases/latest"><span data-lang="pt">Baixar</span><span data-lang="en">Download</span></a>
+    </div>
+  </div>
+</header>
+
+<main class="doc">
+  <h1><span data-lang="pt">Suporte</span><span data-lang="en">Support</span></h1>
+  <p class="updated"><span data-lang="pt">App RESONANT para Android</span><span data-lang="en">RESONANT app for Android</span></p>
+  <div class="card">
+    <h2><span data-lang="pt">Fale com o desenvolvedor</span><span data-lang="en">Contact the developer</span></h2>
+    <p><span data-lang="pt">Dúvidas, problemas e sugestões: abra uma issue no GitHub do projeto. Diga o modelo do celular, a versão do Android e a versão do app (em <b>Sobre</b>). Não coloque senhas, QR codes nem dados de amostras.</span><span data-lang="en">Questions, problems and suggestions: open an issue on the project's GitHub. Include the phone model, the Android version and the app version (in <b>About</b>). Do not include passwords, QR codes or sample data.</span></p>
+    <div class="cta" style="justify-content:flex-start"><a class="btn primary" href="https://github.com/thgdsrbrANJOS/resonant-mobile-releases/issues/new"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5a3.9 3.9 0 0 1 1-2.7c-.1-.2-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .6 1.4.2 2.5.1 2.7a3.9 3.9 0 0 1 1 2.7c0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg><span data-lang="pt">Abrir uma issue</span><span data-lang="en">Open an issue</span></a><a class="btn" href="https://github.com/thgdsrbrANJOS/resonant-mobile-releases/issues"><span data-lang="pt">Ver as issues</span><span data-lang="en">See the issues</span></a></div>
+  </div>
+  <div class="card">
+    <h2><span data-lang="pt">Problemas comuns</span><span data-lang="en">Common problems</span></h2>
+    <details><summary><span data-lang="pt">O app diz que não há status</span><span data-lang="en">The app says there is no status</span></summary>
+      <p class="answer"><span data-lang="pt">Confira se o RESONANT está aberto no computador do espectrômetro, com internet e com o app para celular ligado em Configurações.</span><span data-lang="en">Check that RESONANT is open on the spectrometer computer, online and with the phone app enabled in Settings.</span></p></details>
+    <details><summary><span data-lang="pt">O app pede a senha de novo</span><span data-lang="en">The app asks for the password again</span></summary>
+      <p class="answer"><span data-lang="pt">Isso acontece quando a senha é trocada no RESONANT. Entre com a senha nova.</span><span data-lang="en">This happens when the password is changed in RESONANT. Sign in with the new password.</span></p></details>
+    <details><summary><span data-lang="pt">O celular foi desconectado</span><span data-lang="en">The phone was disconnected</span></summary>
+      <p class="answer"><span data-lang="pt">Outro celular foi pareado com a sua conta, ou o administrador desconectou este. Entre no seu turno no RESONANT e leia um QR code novo.</span><span data-lang="en">Another phone was paired with your account, or the administrator disconnected this one. Start your shift in RESONANT and scan a new QR code.</span></p></details>
+    <details><summary><span data-lang="pt">A atualização não instala</span><span data-lang="en">The update does not install</span></summary>
+      <p class="answer"><span data-lang="pt">Permita que o RESONANT instale apps (o Android pede na primeira vez). Se ainda falhar, baixe o APK mais novo nesta página e instale por cima: os seus dados ficam.</span><span data-lang="en">Allow RESONANT to install apps (Android asks the first time). If it still fails, download the latest APK on this site and install it over the old one: your data stays.</span></p></details>
+  </div>
+  <div class="card">
+    <h2><span data-lang="pt">Documentos</span><span data-lang="en">Documents</span></h2>
+    <p><a href="privacidade.html"><span data-lang="pt">Política de privacidade</span><span data-lang="en">Privacy policy</span></a> · <a href="termos.html"><span data-lang="pt">Termos de uso</span><span data-lang="en">Terms of use</span></a> · <a href="exclusao.html"><span data-lang="pt">Exclusão da conta e dos dados</span><span data-lang="en">Account and data deletion</span></a> · <a href="licencas.html"><span data-lang="pt">Licenças</span><span data-lang="en">Licenses</span></a></p>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div><span data-lang="pt">Desenvolvido por</span><span data-lang="en">Developed by</span> <b>Thiago Anjos</b> · © 2026 RESONANT</div>
+    <nav>
+      <a href="privacidade.html"><span data-lang="pt">Privacidade</span><span data-lang="en">Privacy</span></a>
+      <a href="termos.html"><span data-lang="pt">Termos de uso</span><span data-lang="en">Terms of use</span></a>
+      <a href="exclusao.html"><span data-lang="pt">Exclusão de dados</span><span data-lang="en">Data deletion</span></a>
+      <a href="licencas.html"><span data-lang="pt">Licenças</span><span data-lang="en">Licenses</span></a>
+      <a href="suporte.html"><span data-lang="pt">Suporte</span><span data-lang="en">Support</span></a>
+      <a href="https://github.com/thgdsrbrANJOS/resonant-mobile-releases">GitHub</a>
+    </nav>
+  </div>
+</footer>
+<div class="lightbox" id="lightbox"><img alt=""></div>
+<script src="assets/site.js"></script>
+</body>
+</html>

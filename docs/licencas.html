@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RESONANT · Licenças</title>
+<meta name="description" content="Licenças de terceiros do app RESONANT.">
+<link rel="icon" href="images/logo-light.png">
+<script>
+  (function () {
+    var r = document.documentElement, l = null, th = null;
+    try { l = localStorage.getItem('resonant-lang'); th = localStorage.getItem('resonant-theme'); } catch (e) { }
+    if (!l && location.hash === '#english') l = 'en';
+    r.lang = (l || ((navigator.language || 'pt').toLowerCase().indexOf('pt') === 0 ? 'pt' : 'en')) === 'en' ? 'en' : 'pt-BR';
+    r.setAttribute('data-theme', th || (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+  })();
+</script>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<span hidden data-title-pt="RESONANT · Licenças" data-title-en="RESONANT · Licenses"></span>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img data-logo src="images/logo-light.png" alt=""><span>RESONANT</span></a>
+    <nav class="nav">
+      <a href="index.html"><span data-lang="pt">Início</span><span data-lang="en">Home</span></a>
+      <a href="index.html#como-funciona"><span data-lang="pt">Como funciona</span><span data-lang="en">How it works</span></a>
+      <a href="index.html#instalar"><span data-lang="pt">Instalar</span><span data-lang="en">Install</span></a>
+      <a href="privacidade.html"><span data-lang="pt">Privacidade</span><span data-lang="en">Privacy</span></a>
+      <a href="suporte.html"><span data-lang="pt">Suporte</span><span data-lang="en">Support</span></a>
+    </nav>
+    <div class="top-actions">
+      <div class="seg" role="group" aria-label="Idioma / Language">
+        <button type="button" data-set-lang="pt" aria-pressed="true">PT</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button type="button" class="icon-btn" data-toggle-theme title="Tema claro / escuro · Light / dark theme" aria-label="Tema claro ou escuro · Light or dark theme">
+        <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <a class="btn primary small" data-download href="https://github.com/thgdsrbrANJOS/resonant-mobile-releases/releases/latest"><span data-lang="pt">Baixar</span><span data-lang="en">Download</span></a>
+    </div>
+  </div>
+</header>
+
+<main class="doc">
+  <h1><span data-lang="pt">Licenças</span><span data-lang="en">Licenses</span></h1>
+  <p class="updated"><span data-lang="pt">App RESONANT 1.02</span><span data-lang="en">RESONANT app 1.02</span></p>
+  <div class="card">
+    <p><span data-lang="pt">O app RESONANT é software proprietário (© 2026 Thiago Anjos). Ele usa componentes de código aberto sob as licenças MIT, Apache 2.0 e BSD, sem modificações. O texto completo, o mesmo de <b>Sobre → Licenças de terceiros</b> no app, está abaixo.</span><span data-lang="en">The RESONANT app is proprietary software (© 2026 Thiago Anjos). It uses open-source components under the MIT, Apache 2.0 and BSD licenses, unmodified. The full text, the same as <b>About → Third-party licenses</b> in the app, is below.</span></p>
+    <table class="lic"><tr><th><span data-lang="pt">Componente</span><span data-lang="en">Component</span></th><th><span data-lang="pt">Licença</span><span data-lang="en">License</span></th><th><span data-lang="pt">Autor</span><span data-lang="en">Author</span></th></tr><tr><td>.NET MAUI, .NET for Android, AndroidX</td><td><span class="tag">MIT</span></td><td>Microsoft / .NET Foundation</td></tr><tr><td>Fluent UI System Icons</td><td><span class="tag">MIT</span></td><td>Microsoft</td></tr><tr><td>ZXing.Net.MAUI, ZXing.Net</td><td><span class="tag">MIT / Apache 2.0</span></td><td>Redth, Michael Jahn</td></tr><tr><td>Material Components for Android</td><td><span class="tag">Apache 2.0</span></td><td>Google</td></tr><tr><td>Tink, Gson, Guava, Error Prone, AutoValue</td><td><span class="tag">Apache 2.0</span></td><td>Google</td></tr><tr><td>Kotlin, kotlinx</td><td><span class="tag">Apache 2.0</span></td><td>JetBrains</td></tr><tr><td>JSpecify</td><td><span class="tag">Apache 2.0</span></td><td>JSpecify</td></tr><tr><td>Glide</td><td><span class="tag">BSD / MIT / Apache 2.0</span></td><td>Bump Technologies</td></tr><tr><td>JSR-305</td><td><span class="tag">BSD-3-Clause</span></td><td>FindBugs</td></tr></table>
+    <details><summary><span data-lang="pt">Texto completo dos avisos e licenças</span><span data-lang="en">Full notices and license texts</span></summary><pre>RESONANT (app para celular) — AVISOS E LICENÇAS DE COMPONENTES DE TERCEIROS
+
+O app RESONANT é software proprietário. © 2026 Thiago Anjos. Todos os direitos reservados.
+
+O app usa os componentes de código aberto listados abaixo. Cada um continua sob a sua própria licença, reproduzida neste texto como essas licenças exigem. Todas são licenças permissivas (MIT, Apache 2.0 e BSD): permitem usar e distribuir o app sem abrir o código dele. Nenhum componente foi modificado.
+
+Nomes e marcas (Google, Android, Google Drive, Microsoft, .NET, Bruker, TopSpin, IconNMR) pertencem aos seus donos; o RESONANT não é afiliado a eles.
+
+------------------------------------------------------------
+PARTE 1 — LICENÇA MIT
+------------------------------------------------------------
+
+• .NET MAUI (Microsoft.Maui.Controls 10.0) e .NET 10 para Android, incluindo Microsoft.Extensions e as vinculações Xamarin.AndroidX/Xamarin.Google
+  https://github.com/dotnet/maui · https://github.com/dotnet/android · https://github.com/dotnet/android-libraries
+  Copyright (c) .NET Foundation and Contributors
+
+• Fluent UI System Icons (ícones do app, os mesmos do RESONANT no computador)
+  https://github.com/microsoft/fluentui-system-icons
+  Copyright (c) 2020 Microsoft Corporation
+
+• ZXing.Net.MAUI 0.4.0 (leitor de QR code)
+  https://github.com/Redth/ZXing.Net.Maui
+  Copyright (c) 2022 Jonathan Dick
+
+------------------------------------------------------------
+PARTE 2 — LICENÇA APACHE, VERSÃO 2.0
+------------------------------------------------------------
+
+• ZXing.Net 0.16.9 (decodificação do QR code), port do projeto ZXing
+  https://github.com/micjahn/ZXing.Net · https://github.com/zxing/zxing
+  Copyright (c) Michael Jahn; Copyright (c) ZXing authors
+
+• Bibliotecas AndroidX (Activity, AppCompat, Core, Lifecycle, Navigation, Fragment, RecyclerView, CameraX e demais)
+  e AndroidX Security Crypto (armazenamento seguro)
+  https://developer.android.com/jetpack/androidx
+  Copyright (c) The Android Open Source Project
+
+• Material Components for Android 1.12.0
+  https://github.com/material-components/material-components-android
+  Copyright (c) Google LLC
+
+• Tink 1.18 (criptografia usada pelo armazenamento seguro), Gson 2.13, Guava ListenableFuture 1.0,
+  Error Prone Annotations 2.41, AutoValue Annotations 1.9
+  https://github.com/tink-crypto/tink-java · https://github.com/google/gson · https://github.com/google/guava
+  https://github.com/google/error-prone · https://github.com/google/auto
+  Copyright (c) Google LLC
+
+• Kotlin Standard Library 2.2, kotlinx.coroutines 1.10, kotlinx.serialization 1.9, JetBrains Annotations 26
+  https://github.com/JetBrains/kotlin · https://github.com/Kotlin/kotlinx.coroutines
+  https://github.com/Kotlin/kotlinx.serialization · https://github.com/JetBrains/java-annotations
+  Copyright (c) JetBrains s.r.o. and Kotlin Programming Language contributors
+
+• JSpecify 1.0
+  https://github.com/jspecify/jspecify
+  Copyright (c) The JSpecify Authors
+
+------------------------------------------------------------
+PARTE 3 — LICENÇAS BSD
+------------------------------------------------------------
+
+• Glide 4.16 (carregamento de imagens usado pelo .NET MAUI) — licença BSD de 2 cláusulas, com partes sob MIT e Apache 2.0
+  https://github.com/bumptech/glide
+  Copyright (c) 2014 Google, Inc.
+
+• JSR 305 Annotations 3.0.2 — licença BSD de 3 cláusulas
+  https://github.com/amaembo/jsr-305
+  Copyright (c) 2007-2009 JSR 305 expert group
+
+============================================================
+TEXTO DA LICENÇA MIT
+============================================================
+
+MIT License
+
+Copyright (c) &lt;ano&gt; &lt;titulares indicados na Parte 1&gt;
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the &quot;Software&quot;), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+============================================================
+TEXTO DA LICENÇA APACHE 2.0
+============================================================
+
+                              Apache License
+                        Version 2.0, January 2004
+                     http://www.apache.org/licenses/
+
+TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+1. Definitions.
+
+   &quot;License&quot; shall mean the terms and conditions for use, reproduction,
+   and distribution as defined by Sections 1 through 9 of this document.
+
+   &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+
+   &quot;Legal Entity&quot; shall mean the union of the acting entity and all
+   other entities that control, are controlled by, or are under common
+   control with that entity. For the purposes of this definition,
+   &quot;control&quot; means (i) the power, direct or indirect, to cause the
+   direction or management of such entity, whether by contract or
+   otherwise, or (ii) ownership of fifty percent (50%) or more of the
+   outstanding shares, or (iii) beneficial ownership of such entity.
+
+   &quot;You&quot; (or &quot;Your&quot;) shall mean an individual or Legal Entity
+   exercising permissions granted by this License.
+
+   &quot;Source&quot; form shall mean the preferred form for making modifications,
+   including but not limited to software source code, documentation
+   source, and configuration files.
+
+   &quot;Object&quot; form shall mean any form resulting from mechanical
+   transformation or translation of a Source form, including but
+   not limited to compiled object code, generated documentation,
+   and conversions to other media types.
+
+   &quot;Work&quot; shall mean the work of authorship, whether in Source or
+   Object form, made available under the License, as indicated by a
+   copyright notice that is included in or attached to the work
+   (an example is provided in the Appendix below).
+
+   &quot;Derivative Works&quot; shall mean any work, whether in Source or Object
+   form, that is based on (or derived from) the Work and for which the
+   editorial revisions, annotations, elaborations, or other modifications
+   represent, as a whole, an original work of authorship. For the purposes
+   of this License, Derivative Works shall not include works that remain
+   separable from, or merely link (or bind by name) to the interfaces of,
+   the Work and Derivative Works thereof.
+
+   &quot;Contribution&quot; shall mean any work of authorship, including
+   the original version of the Work and any modifications or additions
+   to that Work or Derivative Works thereof, that is intentionally
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   or by an individual or Legal Entity authorized to submit on behalf of
+   the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+   means any form of electronic, verbal, or written communication sent
+   to the Licensor or its representatives, including but not limited to
+   communication on electronic mailing lists, source code control systems,
+   and issue tracking systems that are managed by, or on behalf of, the
+   Licensor for the purpose of discussing and improving the Work, but
+   excluding communication that is conspicuously marked or otherwise
+   designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+
+   &quot;Contributor&quot; shall mean Licensor and any individual or Legal Entity
+   on behalf of whom a Contribution has been received by Licensor and
+   subsequently incorporated within the Work.
+
+2. Grant of Copyright License. Subject to the terms and conditions of
+   this License, each Contributor hereby grants to You a perpetual,
+   worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+   copyright license to reproduce, prepare Derivative Works of,
+   publicly display, publicly perform, sublicense, and distribute the
+   Work and such Derivative Works in Source or Object form.
+
+3. Grant of Patent License. Subject to the terms and conditions of
+   this License, each Contributor hereby grants to You a perpetual,
+   worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+   (except as stated in this section) patent license to make, have made,
+   use, offer to sell, sell, import, and otherwise transfer the Work,
+   where such license applies only to those patent claims licensable
+   by such Contributor that are necessarily infringed by their
+   Contribution(s) alone or by combination of their Contribution(s)
+   with the Work to which such Contribution(s) was submitted. If You
+   institute patent litigation against any entity (including a
+   cross-claim or counterclaim in a lawsuit) alleging that the Work
+   or a Contribution incorporated within the Work constitutes direct
+   or contributory patent infringement, then any patent licenses
+   granted to You under this License for that Work shall terminate
+   as of the date such litigation is filed.
+
+4. Redistribution. You may reproduce and distribute copies of the
+   Work or Derivative Works thereof in any medium, with or without
+   modifications, and in Source or Object form, provided that You
+   meet the following conditions:
+
+   (a) You must give any other recipients of the Work or
+       Derivative Works a copy of this License; and
+
+   (b) You must cause any modified files to carry prominent notices
+       stating that You changed the files; and
+
+   (c) You must retain, in the Source form of any Derivative Works
+       that You distribute, all copyright, patent, trademark, and
+       attribution notices from the Source form of the Work,
+       excluding those notices that do not pertain to any part of
+       the Derivative Works; and
+
+   (d) If the Work includes a &quot;NOTICE&quot; text file as part of its
+       distribution, then any Derivative Works that You distribute must
+       include a readable copy of the attribution notices contained
+       within such NOTICE file, excluding those notices that do not
+       pertain to any part of the Derivative Works, in at least one
+       of the following places: within a NOTICE text file distributed
+       as part of the Derivative Works; within the Source form or
+       documentation, if provided along with the Derivative Works; or,
+       within a display generated by the Derivative Works, if and
+       wherever such third-party notices normally appear. The contents
+       of the NOTICE file are for informational purposes only and
+       do not modify the License. You may add Your own attribution
+       notices within Derivative Works that You distribute, alongside
+       or as an addendum to the NOTICE text from the Work, provided
+       that such additional attribution notices cannot be construed
+       as modifying the License.
+
+   You may add Your own copyright statement to Your modifications and
+   may provide additional or different license terms and conditions
+   for use, reproduction, or distribution of Your modifications, or
+   for any such Derivative Works as a whole, provided Your use,
+   reproduction, and distribution of the Work otherwise complies with
+   the conditions stated in this License.
+
+5. Submission of Contributions. Unless You explicitly state otherwise,
+   any Contribution intentionally submitted for inclusion in the Work
+   by You to the Licensor shall be under the terms and conditions of
+   this License, without any additional terms or conditions.
+   Notwithstanding the above, nothing herein shall supersede or modify
+   the terms of any separate license agreement you may have executed
+   with Licensor regarding such Contributions.
+
+6. Trademarks. This License does not grant permission to use the trade
+   names, trademarks, service marks, or product names of the Licensor,
+   except as required for reasonable and customary use in describing the
+   origin of the Work and reproducing the content of the NOTICE file.
+
+7. Disclaimer of Warranty. Unless required by applicable law or
+   agreed to in writing, Licensor provides the Work (and each
+   Contributor provides its Contributions) on an &quot;AS IS&quot; BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+   implied, including, without limitation, any warranties or conditions
+   of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+   PARTICULAR PURPOSE. You are solely responsible for determining the
+   appropriateness of using or redistributing the Work and assume any
+   risks associated with Your exercise of permissions under this License.
+
+8. Limitation of Liability. In no event and under no legal theory,
+   whether in tort (including negligence), contract, or otherwise,
+   unless required by applicable law (such as deliberate and grossly
+   negligent acts) or agreed to in writing, shall any Contributor be
+   liable to You for damages, including any direct, indirect, special,
+   incidental, or consequential damages of any character arising as a
+   result of this License or out of the use or inability to use the
+   Work (including but not limited to damages for loss of goodwill,
+   work stoppage, computer failure or malfunction, or any and all
+   other commercial damages or losses), even if such Contributor
+   has been advised of the possibility of such damages.
+
+9. Accepting Warranty or Additional Liability. While redistributing
+   the Work or Derivative Works thereof, You may choose to offer,
+   and charge a fee for, acceptance of support, warranty, indemnity,
+   or other liability obligations and/or rights consistent with this
+   License. However, in accepting such obligations, You may act only
+   on Your own behalf and on Your sole responsibility, not on behalf
+   of any other Contributor, and only if You agree to indemnify,
+   defend, and hold each Contributor harmless for any liability
+   incurred by, or claims asserted against, such Contributor by reason
+   of your accepting any such warranty or additional liability.
+
+
+============================================================
+TEXTO DA LICENÇA BSD DE 2 CLÁUSULAS (Glide)
+============================================================
+
+Copyright 2014 Google, Inc. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification, are
+permitted provided that the following conditions are met:
+
+   1. Redistributions of source code must retain the above copyright notice, this list of
+         conditions and the following disclaimer.
+
+   2. Redistributions in binary form must reproduce the above copyright notice, this list
+         of conditions and the following disclaimer in the documentation and/or other materials
+         provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY GOOGLE, INC. ``AS IS&#x27;&#x27; AND ANY EXPRESS OR IMPLIED
+WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND
+FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL GOOGLE, INC. OR
+CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF
+ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+The views and conclusions contained in the software and documentation are those of the
+authors and should not be interpreted as representing official policies, either expressed
+or implied, of Google, Inc.
+
+============================================================
+TEXTO DA LICENÇA BSD DE 3 CLÁUSULAS (JSR 305 Annotations)
+============================================================
+
+Copyright (c) 2007-2009, JSR305 expert group
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification, are
+permitted provided that the following conditions are met:
+
+    * Redistributions of source code must retain the above copyright notice, this list of
+      conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above copyright notice, this list of
+      conditions and the following disclaimer in the documentation and/or other materials
+      provided with the distribution.
+    * Neither the name of the JSR305 expert group nor the names of its contributors may be
+      used to endorse or promote products derived from this software without specific prior
+      written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS &quot;AS IS&quot; AND ANY EXPRESS
+OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE
+COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION)
+HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR
+TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE,
+EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+</pre></details>
+    <p><span data-lang="pt">Termos do app: <a href="termos.html">Termos de uso</a>.</span><span data-lang="en">App terms: <a href="termos.html">Terms of use</a>.</span></p>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div><span data-lang="pt">Desenvolvido por</span><span data-lang="en">Developed by</span> <b>Thiago Anjos</b> · © 2026 RESONANT</div>
+    <nav>
+      <a href="privacidade.html"><span data-lang="pt">Privacidade</span><span data-lang="en">Privacy</span></a>
+      <a href="termos.html"><span data-lang="pt">Termos de uso</span><span data-lang="en">Terms of use</span></a>
+      <a href="exclusao.html"><span data-lang="pt">Exclusão de dados</span><span data-lang="en">Data deletion</span></a>
+      <a href="licencas.html"><span data-lang="pt">Licenças</span><span data-lang="en">Licenses</span></a>
+      <a href="suporte.html"><span data-lang="pt">Suporte</span><span data-lang="en">Support</span></a>
+      <a href="https://github.com/thgdsrbrANJOS/resonant-mobile-releases">GitHub</a>
+    </nav>
+  </div>
+</footer>
+<div class="lightbox" id="lightbox"><img alt=""></div>
+<script src="assets/site.js"></script>
+</body>
+</html>

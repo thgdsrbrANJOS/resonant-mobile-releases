@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RESONANT · Exclusão de dados</title>
+<meta name="description" content="Como apagar os dados do app RESONANT e excluir a conta de operador.">
+<link rel="icon" href="images/logo-light.png">
+<script>
+  (function () {
+    var r = document.documentElement, l = null, th = null;
+    try { l = localStorage.getItem('resonant-lang'); th = localStorage.getItem('resonant-theme'); } catch (e) { }
+    if (!l && location.hash === '#english') l = 'en';
+    r.lang = (l || ((navigator.language || 'pt').toLowerCase().indexOf('pt') === 0 ? 'pt' : 'en')) === 'en' ? 'en' : 'pt-BR';
+    r.setAttribute('data-theme', th || (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+  })();
+</script>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<span hidden data-title-pt="RESONANT · Exclusão de dados" data-title-en="RESONANT · Data deletion"></span>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img data-logo src="images/logo-light.png" alt=""><span>RESONANT</span></a>
+    <nav class="nav">
+      <a href="index.html"><span data-lang="pt">Início</span><span data-lang="en">Home</span></a>
+      <a href="index.html#como-funciona"><span data-lang="pt">Como funciona</span><span data-lang="en">How it works</span></a>
+      <a href="index.html#instalar"><span data-lang="pt">Instalar</span><span data-lang="en">Install</span></a>
+      <a href="privacidade.html"><span data-lang="pt">Privacidade</span><span data-lang="en">Privacy</span></a>
+      <a href="suporte.html"><span data-lang="pt">Suporte</span><span data-lang="en">Support</span></a>
+    </nav>
+    <div class="top-actions">
+      <div class="seg" role="group" aria-label="Idioma / Language">
+        <button type="button" data-set-lang="pt" aria-pressed="true">PT</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button type="button" class="icon-btn" data-toggle-theme title="Tema claro / escuro · Light / dark theme" aria-label="Tema claro ou escuro · Light or dark theme">
+        <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <a class="btn primary small" data-download href="https://github.com/thgdsrbrANJOS/resonant-mobile-releases/releases/latest"><span data-lang="pt">Baixar</span><span data-lang="en">Download</span></a>
+    </div>
+  </div>
+</header>
+
+<main class="doc">
+  <h1><span data-lang="pt">Exclusão da conta e dos dados</span><span data-lang="en">Account and data deletion</span></h1>
+  <p class="updated"><span data-lang="pt">App RESONANT para Android, de Thiago Anjos</span><span data-lang="en">RESONANT app for Android, by Thiago Anjos</span></p>
+  <div class="card" data-lang="pt">
+    <h2>Em resumo</h2>
+    <p>O app RESONANT não cria conta com o desenvolvedor e não envia dados para ele. A "conta" usada no app é o cadastro do operador no RESONANT do laboratório. Por isso, a exclusão é feita no próprio celular e pelo administrador do RESONANT, sem precisar pedir nada ao desenvolvedor.</p>
+    <h2>1. Apagar os dados do celular</h2>
+    <ol><li>No app, abra o menu e toque em <b>Sobre</b>.</li>
+      <li>Toque em <b>Desconectar este celular</b> e confirme. O app apaga o pareamento, o seu e-mail e a chave derivada da senha, e avisa o RESONANT que o celular foi desconectado.</li>
+      <li>Se preferir, desinstale o app: isso também apaga tudo o que ele guardou.</li></ol>
+    <p><b>Sair da conta</b> apaga o e-mail e a chave, mas mantém o pareamento, para você entrar de novo depois.</p>
+    <h2>2. Excluir o seu cadastro no laboratório</h2>
+    <p>O seu cadastro de operador, o histórico de análises e a planilha ficam no computador do RESONANT e na conta Google do laboratório, sob controle do laboratório. Peça ao administrador do RESONANT para:</p>
+    <ul><li><b>desconectar o seu celular</b> (na lista de Operadores do RESONANT), ou</li><li><b>excluir o seu cadastro de operador</b>, o que também tira o acesso do celular.</li></ul>
+    <h2>3. O que o desenvolvedor guarda</h2>
+    <p>Nada. Não há servidor do app, cadastro, estatística ou rastreamento. Não existem dados seus com o desenvolvedor para apagar ou guardar por algum prazo.</p>
+    <h2>Dúvidas</h2>
+    <p>Pela <a href="suporte.html">página de suporte</a>. Veja também a <a href="privacidade.html">política de privacidade</a>.</p>
+  </div>
+  <div class="card" data-lang="en">
+    <h2>In short</h2>
+    <p>The RESONANT app creates no account with the developer and sends no data to them. The "account" used in the app is the operator's registration in the lab's RESONANT. So deletion is done on the phone itself and by the RESONANT administrator, without asking the developer for anything.</p>
+    <h2>1. Delete the data on the phone</h2>
+    <ol><li>In the app, open the menu and tap <b>About</b>.</li>
+      <li>Tap <b>Disconnect this phone</b> and confirm. The app erases the pairing, your e-mail and the key derived from your password, and tells RESONANT that the phone was disconnected.</li>
+      <li>Or uninstall the app: that also erases everything it stored.</li></ol>
+    <p><b>Sign out</b> erases the e-mail and key but keeps the pairing, so you can sign in again later.</p>
+    <h2>2. Delete your registration in the lab</h2>
+    <p>Your operator registration, the analysis history and the spreadsheet live on the RESONANT computer and in the lab's Google account, under the lab's control. Ask the RESONANT administrator to:</p>
+    <ul><li><b>disconnect your phone</b> (in the RESONANT Operators list), or</li><li><b>delete your operator registration</b>, which also removes the phone's access.</li></ul>
+    <h2>3. What the developer keeps</h2>
+    <p>Nothing. There is no app server, sign-up, analytics or tracking. There is no data of yours with the developer to delete or retain for any period.</p>
+    <h2>Questions</h2>
+    <p>Through the <a href="suporte.html">support page</a>. See also the <a href="privacidade.html">privacy policy</a>.</p>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div><span data-lang="pt">Desenvolvido por</span><span data-lang="en">Developed by</span> <b>Thiago Anjos</b> · © 2026 RESONANT</div>
+    <nav>
+      <a href="privacidade.html"><span data-lang="pt">Privacidade</span><span data-lang="en">Privacy</span></a>
+      <a href="termos.html"><span data-lang="pt">Termos de uso</span><span data-lang="en">Terms of use</span></a>
+      <a href="exclusao.html"><span data-lang="pt">Exclusão de dados</span><span data-lang="en">Data deletion</span></a>
+      <a href="licencas.html"><span data-lang="pt">Licenças</span><span data-lang="en">Licenses</span></a>
+      <a href="suporte.html"><span data-lang="pt">Suporte</span><span data-lang="en">Support</span></a>
+      <a href="https://github.com/thgdsrbrANJOS/resonant-mobile-releases">GitHub</a>
+    </nav>
+  </div>
+</footer>
+<div class="lightbox" id="lightbox"><img alt=""></div>
+<script src="assets/site.js"></script>
+</body>
+</html>
